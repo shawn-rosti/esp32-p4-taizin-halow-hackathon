@@ -1,0 +1,14 @@
+diff --git a/examples/halow_netif/sdkconfig.defaults b/examples/halow_netif/sdkconfig.defaults
+index 459d94c..9a2db23 100644
+--- a/examples/halow_netif/sdkconfig.defaults
++++ b/examples/halow_netif/sdkconfig.defaults
+@@ -10,7 +10,8 @@ CONFIG_ESPTOOLPY_FLASHSIZE_16MB=y
+ CONFIG_PARTITION_TABLE_CUSTOM=y
+ CONFIG_COMPILER_OPTIMIZATION_PERF=y
+ CONFIG_COMPILER_ORPHAN_SECTIONS_WARNING=y
+-CONFIG_ESP32P4_REV_MIN_0=y
++CONFIG_ESP32P4_SELECTS_REV_LESS_V3=y
++CONFIG_ESP32P4_REV_MIN_100=y
+ CONFIG_SPIRAM=y
+ CONFIG_SPIRAM_SPEED_200M=y
+ CONFIG_SPIRAM_XIP_FROM_PSRAM=y
